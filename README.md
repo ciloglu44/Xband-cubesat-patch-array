@@ -42,7 +42,7 @@ I tuned the design with every HFSS sweep run by hand. Next time, I'd script the 
 
 ## Contents
 
-- [`report.pdf`](report.pdf): full bachelor report
+- [Full bachelor report (PDF)](Report_X-Band.pdf)
 <!-- - `images/`, `plots/`: photos and results -->
 <!-- - `hfss/`: HFSS project (only if the team/lab is OK with sharing it) -->
 
