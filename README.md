@@ -8,6 +8,7 @@ A 4×4 right-hand circularly polarised microstrip patch array at 10.45–10.50 G
 ## Key numbers
 
 | | |
+| Parameter | Value |
 |---|---|
 | Frequency | 10.45–10.50 GHz |
 | Polarisation | RHCP |
